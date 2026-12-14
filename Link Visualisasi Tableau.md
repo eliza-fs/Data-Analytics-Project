@@ -1,3 +1,2 @@
 Link Tableau: 
-https://public.tableau.com/app/profile/elizaveta.susanto/viz/UASDataVisualization_1782996336
-6460/Dashboard?publish=yes
+https://public.tableau.com/app/profile/elizaveta.susanto/viz/UASDataVisualization_17829963366460/Dashboard?publish=yes
